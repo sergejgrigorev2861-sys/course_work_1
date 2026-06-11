@@ -20,10 +20,5 @@ htmlcov/
 logs/
 *.log
 
-# Project specific
-data/operations.xlsx
-user_settings.json
-spending_by_category.json
-
 # Poetry
 poetry.lock

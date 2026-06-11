@@ -171,7 +171,8 @@ def get_top_transactions(transactions: List[Dict[str, Any]]) -> List[Dict[str, A
 
 
 def get_currency_rates() -> List[Dict[str, Any]]:
-    print("DEBUG: get_currency_rates called")
+
+
     try:
         with open('user_settings.json', 'r', encoding='utf-8') as f:
             settings = json.load(f)
@@ -188,8 +189,7 @@ def get_currency_rates() -> List[Dict[str, Any]]:
 
     rates = []
     for cur in currencies:
-        # Пример API (бесплатный, без ключа)
-        print(f"DEBUG: processing {cur}")
+
         url = f"https://api.exchangerate-api.com/v4/latest/{cur}"
         try:
             resp = requests.get(url, timeout=5)
